@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "885382070979",
+    "firebase_url": "https://fetalmedicalbd-default-rtdb.firebaseio.com",
+    "project_id": "fetalmedicalbd",
+    "storage_bucket": "fetalmedicalbd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:885382070979:android:8398d01907e9604fa19876",
+        "android_client_info": {
+          "package_name": "com.example.fetal_medical"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwaOVXfPreKPoIbXgfgCMDG8N8yBfxk5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
